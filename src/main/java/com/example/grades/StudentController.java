@@ -11,6 +11,7 @@ import org.springframework.web.bind.annotation.PostMapping;
 import org.springframework.web.bind.annotation.RequestBody;
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;
+import java.util.Map;
 
 @RestController
 @RequestMapping("/api")
@@ -44,4 +45,9 @@ public class StudentController {
         logger.info("Added student: id={}, name={}", student.getId(), student.getName());
         return student;
     }
+    @GetMapping("/health")
+     public Map<String, String> health() {
+        logger.info("Health check called");
+        return Map.of("status", "UP");
+}
 }
