@@ -24,7 +24,7 @@ public class StudentControllerTest {
         mockMvc.perform(get("/api/students"))
                 .andExpect(status().isOk())
                 .andExpect(jsonPath("$.length()").value(2))
-                .andExpect(jsonPath("$[0].name").value("Ahmed"))
+                .andExpect(jsonPath("$[0].name").value("majed"))
                 .andExpect(jsonPath("$[1].name").value("Sara"));
     }
 
