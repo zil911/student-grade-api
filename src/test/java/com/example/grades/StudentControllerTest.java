@@ -24,7 +24,7 @@ public class StudentControllerTest {
         mockMvc.perform(get("/api/students"))
                 .andExpect(status().isOk())
                 .andExpect(jsonPath("$.length()").value(2))
-                .andExpect(jsonPath("$[0].name").value("majed"))
+                .andExpect(jsonPath("$[0].name").value("king"))
                 .andExpect(jsonPath("$[1].name").value("Sara"));
     }
 
@@ -46,7 +46,7 @@ public class StudentControllerTest {
     void healthCheckShouldReturnUp() throws Exception {
           mockMvc.perform(get("/api/health"))
                  .andExpect(status().isOk())
-                 .andExpect(jsonPath("$.status").value("majed"));
+                 .andExpect(jsonPath("$.status").value("me"));
 }
 @Test
 void shouldReturnStudentById() throws Exception {

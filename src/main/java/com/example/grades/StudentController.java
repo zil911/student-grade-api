@@ -21,7 +21,7 @@ public class StudentController {
             LoggerFactory.getLogger(StudentController.class);
 
     private final List<Student> students = new ArrayList<>(List.of(
-            new Student(1L, "majed", "SE4111", 95.0),
+            new Student(1L, "king", "SE4111", 95.0),
             new Student(2L, "Sara", "SE4111", 88.5)
     ));
 
@@ -48,6 +48,6 @@ public class StudentController {
     @GetMapping("/health")
      public Map<String, String> health() {
         logger.info("Health check called");
-        return Map.of("status", "majed");
+        return Map.of("status", "me");
 }
 }
