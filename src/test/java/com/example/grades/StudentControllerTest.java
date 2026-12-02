@@ -48,4 +48,10 @@ public class StudentControllerTest {
                  .andExpect(status().isOk())
                  .andExpect(jsonPath("$.status").value("UP"));
 }
+@Test
+void shouldReturnStudentById() throws Exception {
+    mockMvc.perform(get("/api/students/1"))
+            .andExpect(status().isOk())
+            .andExpect(jsonPath("$.id").value(1));
+}
 }
